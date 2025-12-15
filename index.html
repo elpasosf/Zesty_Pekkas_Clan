@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Clash Royale Clan Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Clash Royale Clan Planner</h1>
+
+  <div class="search">
+    <input id="clanTag" placeholder="Clan Tag (ex: #ABC123)" />
+    <button onclick="loadClan()">Load Clan</button>
+  </div>
+
+  <div id="clanInfo"></div>
+
+  <table id="membersTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Trophies</th>
+        <th>Role</th>
+        <th>Donations</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
